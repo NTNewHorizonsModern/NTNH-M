@@ -2640,3 +2640,279 @@ ServerEvents.generateData('after_mods', event => {
       }
     )
 })
+// kubejsstudio custom: kubejsstudio:chemical_plant/quartz_fiber
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/chemical_plant/quartz_fiber',
+      {
+        "type": "hbm:chemical_plant",
+        "name": "quartz_fiber",
+        "input_items": [
+          {"ingredient":"#c:dusts/quartz"},
+          {"ingredient":"#c:ingots/fiberglass"}
+        ],
+        "input_fluids": [
+          {"type":"minecraft:water","amount":2000}
+        ],
+        "output_items": [{"item":"ae2:quartz_fiber", "count":2}],
+        "duration": 100,
+        "power": 100
+      }
+    )
+})
+// kubejsstudio custom: kubejsstudio:fluid_cell_comp_1k
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/fluid_cell_comp_1k',
+      {
+        "type": "hbm:soldering",
+        "output": "ntnhm:fluid_cell_component_1k",
+        "duration": 100,
+        "consumption": 150,
+        "toppings": [
+          {"ingredient":"hbm:plate_polymer","count":16},
+          {"ingredient":"ae2:certus_quartz_crystal","count":8},
+          {"ingredient":"hbm:ingot_desh","count":1}
+        ],
+        "solder": [{"material":"lead","shape":"wire","count":32}]
+      }
+    )
+})
+// kubejsstudio custom: kubejsstudio:fluid_cell_comp_4k
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/fluid_cell_comp_4k',
+      {
+        "type": "hbm:soldering",
+        "output": "ntnhm:fluid_cell_component_4k",
+        "duration": 100,
+        "consumption": 150,
+        "toppings": [
+          {"ingredient":"hbm:plate_polymer","count":16},
+          {"ingredient":"ae2:certus_quartz_crystal","count":8},
+          {"ingredient":"ntnhm:fluid_cell_component_1k","count":3}
+        ],
+        "solder": [{"material":"lead","shape":"wire","count":32}]
+      }
+    )
+})
+// kubejsstudio custom: kubejsstudio:fluid_cell_comp_16k
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/fluid_cell_comp_16k',
+      {
+        "type": "hbm:soldering",
+        "output": "ntnhm:fluid_cell_component_16k",
+        "duration": 100,
+        "consumption": 150,
+        "toppings": [
+          {"ingredient":"hbm:plate_polymer","count":16},
+          {"ingredient":"ae2:certus_quartz_crystal","count":8},
+          {"ingredient":"ntnhm:fluid_cell_component_4k","count":3}
+        ],
+        "solder": [{"material":"lead","shape":"wire","count":32}]
+      }
+    )
+})
+// kubejsstudio custom: kubejsstudio:fluid_cell_comp_64k
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/fluid_cell_comp_64k',
+      {
+        "type": "hbm:soldering",
+        "output": "ntnhm:fluid_cell_component_64k",
+        "duration": 100,
+        "consumption": 150,
+        "toppings": [
+          {"ingredient":"hbm:plate_polymer","count":16},
+          {"ingredient":"ae2:certus_quartz_crystal","count":8},
+          {"ingredient":"ntnhm:fluid_cell_component_16k","count":3}
+        ],
+        "solder": [{"material":"lead","shape":"wire","count":32}]
+      }
+    )
+})
+// kubejsstudio custom: kubejsstudio:fluid_cell_comp_256k
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/fluid_cell_comp_256k',
+      {
+        "type": "hbm:soldering",
+        "output": "ntnhm:fluid_cell_component_256k",
+        "duration": 100,
+        "consumption": 150,
+        "toppings": [
+          {"ingredient":"hbm:plate_polymer","count":16},
+          {"ingredient":"ae2:certus_quartz_crystal","count":8},
+          {"ingredient":"ntnhm:fluid_cell_component_64k","count":3}
+        ],
+        "solder": [{"material":"lead","shape":"wire","count":32}]
+      }
+    )
+})
+// kubejsstudio custom: kubejsstudio:fluid_cell_comp_1m
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/fluid_cell_comp_1m',
+      {
+        "type": "hbm:soldering",
+        "output": "ntnhm:fluid_cell_component_1m",
+        "duration": 100,
+        "consumption": 150,
+        "toppings": [
+          {"ingredient":"hbm:plate_polymer","count":16},
+          {"ingredient":"ae2:certus_quartz_crystal","count":8},
+          {"ingredient":"ntnhm:fluid_cell_component_256k","count":3}
+        ],
+        "solder": [{"material":"lead","shape":"wire","count":32}]
+      }
+    )
+})
+// kubejsstudio custom: kubejsstudio:fluid_cell_comp_4m
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/fluid_cell_comp_4m',
+      {
+        "type": "hbm:soldering",
+        "output": "ntnhm:fluid_cell_component_4m",
+        "duration": 100,
+        "consumption": 150,
+        "toppings": [
+          {"ingredient":"hbm:plate_polymer","count":16},
+          {"ingredient":"ae2:certus_quartz_crystal","count":8},
+          {"ingredient":"ntnhm:fluid_cell_component_1m","count":3}
+        ],
+        "solder": [{"material":"lead","shape":"wire","count":32}]
+      }
+    )
+})
+// kubejsstudio custom: kubejsstudio:fluid_cell_comp_16m
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/fluid_cell_comp_16m',
+      {
+        "type": "hbm:soldering",
+        "output": "ntnhm:fluid_cell_component_16m",
+        "duration": 100,
+        "consumption": 150,
+        "toppings": [
+          {"ingredient":"hbm:plate_polymer","count":16},
+          {"ingredient":"ae2:certus_quartz_crystal","count":8},
+          {"ingredient":"ntnhm:fluid_cell_component_4m","count":3}
+        ],
+        "solder": [{"material":"lead","shape":"wire","count":32}]
+      }
+    )
+})
+// kubejsstudio custom: ae2:network/cells/fluid_storage_cell_1k
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'ae2:recipe/network/cells/fluid_storage_cell_1k',
+      {
+        "type": "hbm:arc_welder",
+        "output": {"id":"ae2:fluid_storage_cell_1k","count":1},
+        "ingredients": [
+          {"ingredient":"ae2:fluid_cell_housing","count":1},
+          {"ingredient":"ntnhm:fluid_cell_component_1k","count":1}
+        ],
+        "duration": 200,
+        "consumption": 250
+      }
+    )
+})
+// kubejsstudio custom: ae2:network/cells/fluid_storage_cell_4k
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'ae2:recipe/network/cells/fluid_storage_cell_4k',
+      {
+        "type": "hbm:arc_welder",
+        "output": {"id":"ae2:fluid_storage_cell_4k","count":1},
+        "ingredients": [
+          {"ingredient":"ae2:fluid_cell_housing","count":1},
+          {"ingredient":"ntnhm:fluid_cell_component_4k","count":1}
+        ],
+        "duration": 200,
+        "consumption": 400
+      }
+    )
+})
+// kubejsstudio custom: ae2:network/cells/fluid_storage_cell_16k
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'ae2:recipe/network/cells/fluid_storage_cell_16k',
+      {
+        "type": "hbm:arc_welder",
+        "output": {"id":"ae2:fluid_storage_cell_16k","count":1},
+        "ingredients": [
+          {"ingredient":"ae2:fluid_cell_housing","count":1},
+          {"ingredient":"ntnhm:fluid_cell_component_16k","count":1}
+        ],
+        "duration": 300,
+        "consumption": 600
+      }
+    )
+})
+// kubejsstudio custom: ae2:network/cells/fluid_storage_cell_64k
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'ae2:recipe/network/cells/fluid_storage_cell_64k',
+      {
+        "type": "hbm:arc_welder",
+        "output": {"id":"ae2:fluid_storage_cell_64k","count":1},
+        "ingredients": [
+          {"ingredient":"ae2:fluid_cell_housing","count":1},
+          {"ingredient":"ntnhm:fluid_cell_component_64k","count":1}
+        ],
+        "duration": 350,
+        "consumption": 1000
+      }
+    )
+})
+// kubejsstudio custom: ae2:network/cells/fluid_storage_cell_256k
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'ae2:recipe/network/cells/fluid_storage_cell_256k',
+      {
+        "type": "hbm:arc_welder",
+        "output": {"id":"ae2:fluid_storage_cell_256k","count":1},
+        "ingredients": [
+          {"ingredient":"ae2:fluid_cell_housing","count":1},
+          {"ingredient":"ntnhm:fluid_cell_component_256k","count":1}
+        ],
+        "duration": 400,
+        "consumption": 1500
+      }
+    )
+})
+// kubejsstudio custom: megacells:cells/standard/fluid_storage_cell_4m
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'megacells:recipe/cells/standard/fluid_storage_cell_4m',
+      {
+        "type": "hbm:arc_welder",
+        "output": {"id":"megacells:fluid_storage_cell_4m","count":1},
+        "ingredients": [
+          {"ingredient":"megacells:mega_fluid_cell_housing","count":1},
+          {"ingredient":"ntnhm:fluid_cell_component_4m","count":1}
+        ],
+        "duration": 500,
+        "consumption": 2000
+      }
+    )
+})
+// kubejsstudio custom: megacells:cells/standard/fluid_storage_cell_1m
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'megacells:recipe/cells/standard/fluid_storage_cell_1m',
+      {
+        "type": "hbm:arc_welder",
+        "output": {"id":"megacells:fluid_storage_cell_4m","count":1},
+        "ingredients": [
+          {"ingredient":"megacells:mega_fluid_cell_housing","count":1},
+          {"ingredient":"ntnhm:fluid_cell_component_4m","count":1}
+        ],
+        "duration": 450,
+        "consumption": 1800
+      }
+    )
+})
